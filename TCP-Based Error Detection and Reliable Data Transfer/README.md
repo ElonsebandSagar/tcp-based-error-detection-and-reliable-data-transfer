@@ -7,7 +7,7 @@
 | Manjunath | SG24CSE067 |
 | Naveen S Jadhav | SG24CSE085 |
 | Pavan | SG24CSE093 |
-| Sagar B Naindtakar | SG24CSE107 |
+| Sagar B Naindrakar | SG24CSE107 |
 
 ## Problem Statement
 

@@ -4,7 +4,7 @@
 
 | Name | USN |
 |---|---|
-| Manjunath | SG24CSE067 |
+| Manjunatha | SG24CSE067 |
 | Naveen S Jadhav | SG24CSE085 |
 | Pavan | SG24CSE093 |
 | Sagar B Naindrakar | SG24CSE107 |
